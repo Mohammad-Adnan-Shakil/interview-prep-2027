@@ -1,12 +1,12 @@
 # interview-prep-2027
 
-DSA and system design prep in Java, January to July 2027.
+DSA and system design prep in Python (LLD in Java), January to July 2027.
 
 ## Structure
-- `dsa/<pattern>/`: one file per problem, each starting with a header (constraints, n_max, brute force, pattern, complexity, hint level, mistake). Template: `dsa/_TEMPLATE.java`.
+- `dsa/<pattern>/`: one file per problem, each starting with a header (constraints, n_max, brute force, pattern, complexity, hint level, mistake). Template: `dsa/_TEMPLATE.py`.
 - `dsa/unseen/`: timed unseen mediums and hards (Stage 2).
-- `java-toolkit/`: Java collections and syntax notes, in my own words.
-- `system-design/`: building blocks, HLD case studies, LLD designs in Java.
+- `python-toolkit/`: Python toolkit notes, in my own words.
+- `system-design/`: building blocks, HLD case studies, LLD designs in Python (LLD in Java).
 
 ## Plan
 | Stage | Weeks | Focus | Gate |
